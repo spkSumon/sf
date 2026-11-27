@@ -52,7 +52,6 @@ body {
 }
 
 /* Inline tekstlinks – één regel voor de hele site (knoppen hebben een class en vallen erbuiten) */
-.starters-note a:not([class]),
 .levering-text a:not([class]),
 .vrijheid-text a:not([class]),
 .kenmerk-item a:not([class]),
@@ -65,7 +64,6 @@ body {
   border-bottom: var(--link-border);
   transition: border-color 0.2s;
 }
-.starters-note a:not([class]):hover,
 .levering-text a:not([class]):hover,
 .vrijheid-text a:not([class]):hover,
 .kenmerk-item a:not([class]):hover,
@@ -688,18 +686,6 @@ body {
   color: var(--gray);
   line-height: 1.9;
   margin-bottom: 1rem;
-  font-weight: 300;
-}
-.starters-divider {
-  width: 32px;
-  height: 1.5px;
-  background: var(--gray-light);
-  margin: 1.5rem 0;
-}
-.starters-note {
-  font-size: 0.975rem;
-  color: #888;
-  line-height: 1.8;
   font-weight: 300;
 }
 
